@@ -5,6 +5,7 @@
 + [Notepad++](https://notepad-plus-plus.org/)
 + [TextMate](https://macromates.com/)
 + [Atom](https://atom.io/)
++ [Zettlr](https://www.zettlr.com/) for Markdown, with citation support for academic and long-form writing
 
 ## Paid desktop applications
 + [Coda 2](https://panic.com/coda/)
@@ -14,5 +15,3 @@
 ## Web applications
 + [Draft](https://draftin.com/draft/users/sign_up) for Markdown
 + [iA Writer](https://ia.net/writer) for Markdown
-
-
